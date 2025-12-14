@@ -233,4 +233,4 @@ Este patrón es extremadamente poderoso y es fundamental para construir aplicaci
 -   **`components/` - La Capa de Vista (UI)**:
     -   `ui/`: Componentes genéricos y de presentación (`Button.jsx`).
     -   `layout/`: Componentes que definen la estructura visual (`MainLayaout.jsx`, `Sidebar.jsx`). `MainLayaout.jsx` contiene el `<Outlet />` de React Router para renderizar las rutas anidadas.
-    -   `products/`: Componentes de dominio específico para productos (`ProductList.jsx`, `CreateProduct.jsx`, `UpdateProduct.jsx`, `ProductForm.jsx`).
+    -   `products/`: Componentes de dominio específico para productos (`ProductList.jsx`, `CreateProduct.jsx`, `UpdateProduct.jsx`, `ProductForm.jsx`)
